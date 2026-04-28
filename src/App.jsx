@@ -1,20 +1,15 @@
-import { Routes, Route } from 'react-router-dom';
-import Navigation from './components/Navbar';
-import Home from './pages/Home';
-import Team from './pages/Team';
-import Contact from './pages/Contact';
+import { Outlet } from 'react-router-dom'
+import Navigation from './components/Navbar'
 
 function App() {
   return (
     <>
       <Navigation />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/team" element={<Team />} />
-        <Route path="/contact" element={<Contact />} />
-      </Routes>
+      <main>
+        <Outlet />   {/* Semua halaman anak akan muncul di sini */}
+      </main>
     </>
-  );
+  )
 }
 
-export default App;
+export default App

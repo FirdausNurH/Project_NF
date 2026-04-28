@@ -2,10 +2,10 @@ import { Container, Row, Col, Card } from 'react-bootstrap';
 
 const Team = () => {
   const team = [
-    { name: "Nadia Putri, M.T.", role: "Founder & Lead Mechanical Engineer", desc: "Spesialis desain sistem energi terbarukan dan termodinamika.", img: "https://picsum.photos/id/64/300/300" },
-    { name: "M. Rifqi Razzan Pratama", role: "CFD & Fluid Dynamics Specialist", desc: "Ahli simulasi aliran fluida menggunakan ANSYS & OpenFOAM.", img: "https://picsum.photos/id/1005/300/300" },
-    { name: "Andika Kamaluddin", role: "Design & Manufacturing Engineer", desc: "Berpengalaman di CAD/CAM dan proses CNC.", img: "https://picsum.photos/id/201/300/300" },
-    { name: "Firdaus Nur H", role: "Materials & Structural Engineer", desc: "Fokus pada kekuatan material dan analisis struktur.", img: "https://picsum.photos/id/1009/300/300" }
+    { name: "Nova, S.HI.", role: "Founder & Lead Mechanical Engineer", desc: "Spesialis desain sistem energi terbarukan dan termodinamika.", img: "/src/assets/Nova.jpeg" },
+    { name: "Firdaus Nur H", role: "CFD & Fluid Dynamics Specialist", desc: "Ahli simulasi aliran fluida menggunakan ANSYS & OpenFOAM.", img: "/src/assets/Firdaus.jpeg" },
+    { name: "Andika Kamaluddin", role: "Design & Manufacturing Engineer", desc: "Berpengalaman di CAD/CAM dan proses CNC.", img: "/src/assets/Andika.jpeg" },
+    { name: "M. Rifqi Razzan Pratama", role: "Materials & Structural Engineer", desc: "Fokus pada kekuatan material dan analisis struktur.", img: "/src/assets/Razzan.jpeg" }
   ];
 
   return (
